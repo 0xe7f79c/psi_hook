@@ -1,4 +1,4 @@
-# psi-hook
+# psi_hook
 
 A minimal caller-enforced VMT Hooking library.
 
