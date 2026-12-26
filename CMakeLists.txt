@@ -7,7 +7,6 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 add_library(psi_hook STATIC
         psi_hook.c
         psi_hook.h
-        example/hook.c
 )
 
 target_include_directories(psi_hook PUBLIC
